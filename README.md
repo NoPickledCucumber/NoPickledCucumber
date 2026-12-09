@@ -1,14 +1,12 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="820" alt="Sisheng Jin · Your Field · Your Specialty">
+  <img src="./assets/banner.svg" width="820" alt="Sisheng Jin · Computer Science &amp; Artificial Intelligence">
 </p>
 
-- 👋 Hi, I’m **Sisheng Jin** ([@NoPickledCucumber](https://github.com/NoPickledCucumber)).
-- 🎓 **Your Degree** from **Your University**.
-- 💼 Currently at **Your Organization**, working on **Your Focus Area**.
+- Hi, I’m **Sisheng Jin** ([@NoPickledCucumber](https://github.com/NoPickledCucumber)).
+- **BSc Computer Science with Artificial Intelligence** from **University of Nottingham**.
+- Currently at **HKUST(GZ)** for further study.
 
 ---
-
-<p align="center"><em>“Your favorite quote goes here.”</em></p>
 
 <p align="center">
   <a href="https://giphy.com/gifs/nyan-cat-BSx6mzbW1ew7K">
