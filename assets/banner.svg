@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img">
+  <title>Profile banner</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#15283b"/>
+      <stop offset="1" stop-color="#28213b"/>
+    </linearGradient>
+    <clipPath id="corners">
+      <rect width="1000" height="280" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="1000" height="280" fill="url(#background)"/>
+    <g fill="none" stroke="#a7b9d4" stroke-opacity=".13" stroke-width="1.4">
+      <ellipse cx="913" cy="305" rx="112" ry="106"/>
+      <ellipse cx="913" cy="305" rx="150" ry="137"/>
+      <ellipse cx="913" cy="305" rx="188" ry="168"/>
+      <ellipse cx="913" cy="305" rx="226" ry="199"/>
+      <ellipse cx="913" cy="305" rx="264" ry="230"/>
+      <ellipse cx="913" cy="305" rx="302" ry="261"/>
+      <ellipse cx="913" cy="305" rx="340" ry="292"/>
+      <ellipse cx="913" cy="305" rx="378" ry="323"/>
+      <ellipse cx="913" cy="305" rx="416" ry="354"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="500" y="128" fill="#e6edf3" font-size="74" font-weight="700" letter-spacing="4">Sisheng Jin</text>
+    <text x="500" y="192" fill="#b3c3d9" font-size="30" letter-spacing="2">Your Field · Your Specialty</text>
+  </g>
+</svg>

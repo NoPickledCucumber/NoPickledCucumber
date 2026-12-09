@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" width="820" alt="Sisheng Jin · Your Field · Your Specialty">
+</p>
 
-<!--
-**NoPickledCucumber/NoPickledCucumber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 👋 Hi, I’m **Sisheng Jin** ([@NoPickledCucumber](https://github.com/NoPickledCucumber)).
+- 🎓 **Your Degree** from **Your University**.
+- 💼 Currently at **Your Organization**, working on **Your Focus Area**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><em>“Your favorite quote goes here.”</em></p>
+
+<p align="center">
+  <a href="https://giphy.com/gifs/nyan-cat-BSx6mzbW1ew7K">
+    <img src="./assets/nyan-cat.gif" width="264" alt="Nyan Cat flying with a rainbow trail">
+  </a>
+</p>
